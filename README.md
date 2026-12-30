@@ -99,4 +99,4 @@ Mobile Performance remains below the release target of 95 because the simulated 
 
 ## Pre-Launch Content Warning
 
-Replace both `Example review` testimonials with confirmed customer copy before launch. Do not publish the placeholders as customer claims.
+Publish only reviews confirmed by the customer, with their source. The two example reviews were removed on 30 December 2026.

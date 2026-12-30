@@ -146,8 +146,8 @@ test("renders benefits, process, and honest testimonial states", async ({ page }
   await expect(page.locator("section[aria-labelledby='benefits-title'] article")).toHaveCount(6);
   await expect(page.locator("section[aria-labelledby='process-title'] ol > li")).toHaveCount(4);
   await expect(page.getByText("Verified recommendation")).toHaveCount(1);
-  await expect(page.getByText("Example review", { exact: true })).toHaveCount(2);
-  await expect(page.getByText("Example review - replace before launch", { exact: true })).toHaveCount(2);
+  await expect(page.getByText("Example review", { exact: true })).toHaveCount(0);
+  await expect(page.getByText("Example review - replace before launch", { exact: true })).toHaveCount(0);
   await expect(page.getByText("Kate Forde", { exact: true })).toBeVisible();
   await expect(page.locator("section[aria-labelledby='testimonials-title'] blockquote").first()).not.toContainText("👌");
 

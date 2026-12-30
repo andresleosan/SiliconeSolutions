@@ -164,18 +164,6 @@ export const testimonials: Testimonial[] = [
     source: "Good Builders Jersey Business - Facebook recommendation",
     verified: true,
   },
-  {
-    quote: "The clean finish and careful attention to detail are exactly what we look for.",
-    author: "Provisional customer example",
-    source: "Example review - replace before launch",
-    verified: false,
-  },
-  {
-    quote: "A straightforward local service with clear communication from quote to finish.",
-    author: "Provisional customer example",
-    source: "Example review - replace before launch",
-    verified: false,
-  },
 ];
 
 export const galleryItems: GalleryItem[] = [
